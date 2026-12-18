@@ -1,0 +1,4 @@
+cond,seed,realized_rate,reelim_loop_median_late,reelim_loop_p95_late,reelim_odom_median_late,reelim_odom_p95_late,frac_updates_relinearizing,relinearized_per_relin_update,time_share_relinearizing_pct,lat_median_relin_late_s,lat_median_norelin_late_s,tree_pose,tree_max_clique_vars,tree_mean_clique_vars,tree_nnz_R,tree_fill_ratio
+odomOnly,0,0,,,4,4,0.1,2,36.1342,6.2792e-05,9e-06,19999,2,2,299991,1
+odomOnly,1,0,,,4,4,0.1,2,36.7693,6.65e-05,9.125e-06,19999,2,2,299991,1
+odomOnly,2,0,,,4,4,0.1,2,35.2469,6.35205e-05,9.375e-06,19999,2,2,299991,1

@@ -1,0 +1,12 @@
+{
+  "gtsam_version": "unknown",
+  "relin_thresh": 0.1,
+  "relin_skip": 10,
+  "factorization": "CHOLESKY",
+  "cache_linearized": true,
+  "eval_every": 500,
+  "tree_every": 2000,
+  "num_poses_run": 20000,
+  "machine": "macOS-26.2-arm64-arm-64bit",
+  "free_gb_at_start": 5.438128128
+}

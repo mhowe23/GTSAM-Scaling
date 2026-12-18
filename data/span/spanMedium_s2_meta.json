@@ -1,0 +1,25 @@
+{
+  "name": "spanMedium_s2",
+  "seed": 2,
+  "num_poses": 20000,
+  "grid_size": 100,
+  "type": "span",
+  "closure_mode": "random",
+  "target_closure_rate": 0.5,
+  "num_loop_closures": 9792,
+  "realized_closure_rate": 0.4896,
+  "min_span_arg": 400,
+  "max_span_arg": 600,
+  "span_min": 400,
+  "span_median": 499.0,
+  "span_p95": 590.0,
+  "span_max": 600,
+  "odom_sigma": [
+    0.05,
+    0.02
+  ],
+  "loop_sigma": [
+    0.05,
+    0.02
+  ]
+}

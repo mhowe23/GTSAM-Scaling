@@ -1,0 +1,25 @@
+{
+  "name": "size5k_s0",
+  "seed": 0,
+  "num_poses": 5000,
+  "grid_size": 100,
+  "type": "size",
+  "closure_mode": "random",
+  "target_closure_rate": 0.5,
+  "num_loop_closures": 2478,
+  "realized_closure_rate": 0.4956,
+  "min_span_arg": 4,
+  "max_span_arg": 2800,
+  "span_min": 4,
+  "span_median": 847.0,
+  "span_p95": 2538.0,
+  "span_max": 2797,
+  "odom_sigma": [
+    0.05,
+    0.02
+  ],
+  "loop_sigma": [
+    0.05,
+    0.02
+  ]
+}

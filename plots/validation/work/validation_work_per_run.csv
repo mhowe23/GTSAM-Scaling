@@ -1,0 +1,2 @@
+cond,seed,realized_rate,reelim_loop_median_late,reelim_loop_p95_late,reelim_odom_median_late,reelim_odom_p95_late,frac_updates_relinearizing,relinearized_per_relin_update,time_share_relinearizing_pct,lat_median_relin_late_s,lat_median_norelin_late_s
+M3500,0,0.558286,70.5,154.85,4,38.75,0.1,142.32,51.9916,0.000639,1.9792e-05
